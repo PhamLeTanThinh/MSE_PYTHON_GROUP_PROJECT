@@ -1,0 +1,17 @@
+# Core UI
+gradio>=4.44.0
+
+# Speech-to-text (AssemblyAI SDK)
+assemblyai>=0.36.0
+
+# Text translation helper
+translate>=3.6.1
+
+# Env variables
+python-dotenv>=1.0.1
+
+# Text-to-speech (ElevenLabs SDK)
+elevenlabs>=1.5.0
+
+# Audio post-processing (requires ffmpeg installed on OS)
+pydub>=0.25.1
