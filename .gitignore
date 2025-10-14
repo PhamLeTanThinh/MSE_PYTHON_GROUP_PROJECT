@@ -65,3 +65,5 @@ gradio_tempdir/
 
 # --- Misc ---
 __MACOSX/
+.env
+.env
