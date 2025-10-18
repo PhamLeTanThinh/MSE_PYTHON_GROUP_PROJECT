@@ -15,3 +15,12 @@ elevenlabs>=1.5.0
 
 # Audio post-processing (requires ffmpeg installed on OS)
 pydub>=0.25.1
+
+# Google Text To Speech
+gTTS==2.5.1
+
+# Langdetect
+langdetect==1.0.9
+
+# Google Deep Translator
+deep-translator==1.11.4
